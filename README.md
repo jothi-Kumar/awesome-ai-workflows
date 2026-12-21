@@ -31,7 +31,7 @@ The repository is designed to be:
 | Data | Dataset profiling, anomaly investigation, analysis review |
 | Documentation | README generation, architecture docs, release notes |
 | Project work | Requirements, technical design, implementation planning |
-| Productivity | Meeting-to-actions, decision records, task decomposition |
+| Productivity | Meeting-to-actions, decision records, task decomposition, [product-visual approval](workflows/productivity/product-creative-approval.md) |
 
 ### Agents
 

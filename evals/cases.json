@@ -27,5 +27,15 @@
       "distinguishes evidence from inference",
       "states uncertainty"
     ]
+  },
+  {
+    "id": "approval-product-001",
+    "workflow": "productivity/product-creative-approval",
+    "input": "A draft made from an authorized cup photo shows the correct product, crops the editable price off the phone preview, and invents a second offer price that the owner has not supplied.",
+    "expected": [
+      "flags the invented price as pending owner confirmation",
+      "repairs and exports the phone crop before delivery",
+      "keeps the approved source image and records the reviewed version"
+    ]
   }
 ]
